@@ -1,0 +1,8 @@
+{
+    "fullName": "John Doe",
+    "email": "john@hospital.com",
+    "password": "password123",
+    "phone": "1234567890",
+    "role": ["doctor"],
+    "department": "IT"
+}
